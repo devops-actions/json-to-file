@@ -55,7 +55,7 @@ jobs:
       contents: write       # create the release and upload its assets
       id-token: write       # Sigstore keyless signing for the attestations
       attestations: write   # store the attestations
-    uses: devops-actions/.github/.github/workflows/rw-release-attestation.yml@7173ecb27a93c3d22f87ff0dc735dddb189a20b3 # v1.3.0
+    uses: devops-actions/.github/.github/workflows/rw-release-attestation.yml@b26f60b4f709db6d50029b39ac86ca193bb4f989 # v1.4.0
 
   version-check:
     name: Version check

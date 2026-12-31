@@ -14,7 +14,7 @@ permissions: read-all
 
 jobs:
   analysis:
-    uses: devops-actions/.github/.github/workflows/rw-ossf-scorecard.yml@7173ecb27a93c3d22f87ff0dc735dddb189a20b3 # v1.3.0
+    uses: devops-actions/.github/.github/workflows/rw-ossf-scorecard.yml@b26f60b4f709db6d50029b39ac86ca193bb4f989 # v1.4.0
     permissions:
       # Needed to upload the results to code-scanning dashboard.
       security-events: write

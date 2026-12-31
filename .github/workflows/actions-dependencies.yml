@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   submit-dependencies:
-    uses: devops-actions/.github/.github/workflows/actions-dependencies.yml@7173ecb27a93c3d22f87ff0dc735dddb189a20b3 # v1.3.0
+    uses: devops-actions/.github/.github/workflows/actions-dependencies.yml@b26f60b4f709db6d50029b39ac86ca193bb4f989 # v1.4.0
     permissions:
       contents: write # Required to read workflow files
       id-token: write # Required for dependency submission
