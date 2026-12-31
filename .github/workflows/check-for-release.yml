@@ -15,7 +15,7 @@ permissions:
 jobs:
   check-release:
     name: Check if release is needed
-    uses: devops-actions/.github/.github/workflows/time-for-new-release.yml@7173ecb27a93c3d22f87ff0dc735dddb189a20b3 # v1.3.0
+    uses: devops-actions/.github/.github/workflows/time-for-new-release.yml@b26f60b4f709db6d50029b39ac86ca193bb4f989 # v1.4.0
     # Workflow automatically detects:
     #   1. Code changes to the action (not just docs/tests)
     #   2. Security-related dependency updates
