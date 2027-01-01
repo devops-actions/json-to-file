@@ -19602,17 +19602,29 @@ function info(message) {
 // src/main.ts
 var fs2 = __toESM(require("fs"));
 var path = __toESM(require("path"));
+function assertValidJson(json) {
+  try {
+    JSON.parse(json);
+  } catch {
+    throw new Error(
+      `The 'json' input is not valid JSON, no file was written. The content is not shown because it can contain sensitive values.`
+    );
+  }
+}
 async function run() {
   try {
-    const json = getInput("json");
-    const fileName = getInput("fileName");
+    const json = getInput("json", { required: true });
+    const fileName = getInput("filename", { required: true });
     info(`Found filename: ${fileName}`);
-    info(`Found json: ${json}`);
+    assertValidJson(json);
     const filePath = path.resolve(fileName);
+    fs2.mkdirSync(path.dirname(filePath), { recursive: true });
     fs2.writeFileSync(filePath, json);
-    info(`File written successfully`);
+    info(
+      `File written successfully: ${fileName} (${Buffer.byteLength(json)} bytes)`
+    );
   } catch (error2) {
-    if (error2 instanceof Error) setFailed(error2.message);
+    setFailed(error2 instanceof Error ? error2.message : String(error2));
   }
 }
 run();
