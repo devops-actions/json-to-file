@@ -7,14 +7,14 @@ Write JSON from to a file, without having to worry about string escaping on a ba
 
 # Usage
 ``` yaml
-- uses: devops-actions/json-to-file@v2.0.0
+- uses: devops-actions/json-to-file@v2.1.0
   with:
     json: '{"test": "test"}'
     filename: 'test.json'
 ```
 
 # Behavior
-These points apply to releases after `v2.0.0`:
+These points apply from `v2.1.0`:
 
 - **The JSON has to be valid.** The action fails on invalid or empty JSON and does not write the file. `v2.0.0` and older wrote any text to the file.
 - **The text is not reformatted.** Spacing, key order and escapes stay the way you passed them in. Only whitespace before and after the JSON is removed, the same as in older versions.
