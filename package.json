@@ -43,5 +43,9 @@
     "prettier": "3.9.10",
     "ts-jest": "^29.4.15",
     "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "glob@>=9": "^15.0.19",
+    "minimatch@>=7": "^11.0.30"
   }
 }
